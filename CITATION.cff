@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these programs, please cite the book."
+title: "Dynamical Systems and Chaos: programs and data"
+type: software
+authors:
+  - family-names: Richardson
+    given-names: "Kurt A."
+license: MIT
+repository-code: "https://github.com/profnimrod/dynamical-systems-and-chaos"
+preferred-citation:
+  type: book
+  title: "Dynamical Systems and Chaos: From Simple Rules to Laws Learned from Data"
+  authors:
+    - family-names: Richardson
+      given-names: "Kurt A."
+  collection-title: "The Shape of Chance"
+  volume: 10
+  publisher:
+    name: "Emergent Publications"
+  year: 2027
+  isbn: "979-8-955605-19-7"

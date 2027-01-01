@@ -1,0 +1,6 @@
+# The packages that the programs in sim/ and the listings in code/ need.
+# The published files were made with Python 3.13.18 and the versions named on each line.
+# Earlier versions than those below have not been tried.
+numpy>=2.1        # 2.5.3
+scipy>=1.14       # 1.18.1
+pillow>=10.0      # 13.0.0

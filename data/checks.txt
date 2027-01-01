@@ -1,0 +1,140 @@
+ok  1  drug, day 3                                                     printed 196          here 196
+ok  1  answer 7, steps from 1e-12                                      printed 48           here 48.4
+ok  2  fixed point of the cosine                                       printed 0.739085     here 0.739085
+ok  2  two-cycle at r = 3.2, product of slopes                         printed 0.16         here 0.16
+ok  2  answer 4, Newton's third step                                   printed 1.70998      here 1.70998
+ok  3  one Runge-Kutta step by hand                                    printed 0.2316       here 0.2316
+ok  3  logistic growth at t = 1 from 0.1                               printed 0.232        here 0.231969
+ok  4  time from 0.75 to 0 with harvest 0.26                           printed 25.6         here 25.6369
+ok  4  time from 0.75 to 0 with harvest 0.251                          printed 93.4         here 93.3697
+ok  4  time from 0.75 to 0 with harvest 0.2501                         printed 308.2        here 308.162
+ok  4  end of the lower branch of the switch                           printed 0.3849       here 0.3849
+ok  5  pendulum of size 2.0: elliptic integral                         printed 8.35         here 8.34975
+ok  5  pendulum of size 0.2: elliptic integral                         printed 6.3          here 6.29893
+ok  5  period of the large predator-prey cycle                         printed 6.66         here 6.66351
+ok  6  answer 7                                                        printed 0.9          here 0.9
+ok  7  Van der Pol, period for mu = 0.1                                printed 6.29         here 6.28711
+ok  7  Van der Pol, period for mu = 1.0                                printed 6.66         here 6.66329
+ok  7  Van der Pol, period for mu = 5.0                                printed 11.61        here 11.6122
+ok  7  Van der Pol, period for mu = 20.0                               printed 34.68        here 34.6823
+ok  8  second doubling                                                 printed 3.44949      here 3.44949
+ok  8  end of period 4                                                 printed 3.54409      here 3.54409
+ok  8  end of period 8                                                 printed 3.56441      here 3.56441
+ok  8  start of the window of period three                             printed 3.82843      here 3.82843
+ok  9  exact orbit at r = 4, fifth step                                printed 0.9961       here 0.996326
+ok  10 exponent at r = 3.9, from the gap of two copies                 printed 0.4961       here 0.495997
+ok  10 exponent at r = 3.83, from the gap of two copies                printed -0.3697      here -0.369655
+ok  10 exponent at r = 3.5, from the gap of two copies                 printed -0.8725      here -0.872506
+ok  11 time below 0.1 at r = 4                                         printed 20.5         here 20.4833
+ok  11 answer 2, above 0.9                                             printed 0.205        here 0.204833
+ok  11 variance at r = 4                                               printed 0.1251       here 0.125
+ok  11 average in the right-hand half of the cubic                     printed 1.008        here 1.00842
+ok  12 largest exponent of Lorenz's equations                          printed 0.906        here 0.902626
+ok  12 smallest exponent                                               printed -14.57       here -14.5676
+ok  12 onset of instability                                            printed 24.74        here 24.7368
+ok  12 answer 5                                                        printed 12.7         here 12.7074
+ok  13 exponents of Henon's map: the larger                            printed 0.42         here 0.419454
+ok  13 their sum is ln 0.3                                             printed -1.204       here -1.20397
+ok  13 dimension from them                                             printed 1.259        here 1.25838
+ok  13 answer 6                                                        printed 0.222        here 0.221849
+ok  13 struck rotor: per cent of starts that end at rest               printed 34           here 34.055
+ok  13 struck rotor: per cent that end rocking                         printed 36           here 35.72
+ok  13 struck rotor: per cent that go round once between blows         printed 22           here 21.7517
+ok  13 struck rotor: per cent that go round in a rhythm of several blows printed 7            here 7.11
+ok  13 struck rotor: per cent that go round twice between blows        printed 1            here 1.36333
+ok  13 struck rotor: per cent whose kind changes when moved by 0.1     printed 57.2         here 57.2867
+ok  13 struck rotor: per cent whose kind changes when moved by 0.01    printed 52.1         here 52.4567
+ok  13 struck rotor: per cent whose kind changes when moved by 0.001   printed 48.3         here 48.0983
+ok  13 struck rotor: per cent whose kind changes when moved by 0.0001  printed 44.4         here 44.505
+ok  13 struck rotor: its power, from the three smaller errors          printed 0.035        here 0.0356959
+ok  13 struck rotor: per cent of the doubt removed by 1000 times the precision printed 22           here 22.3118
+ok  15 rule 90 after 40 steps is Pascal's triangle mod 2               printed 4            here 4
+ok  15 longest cycle of rule 30 on 14 cells                            printed 1428         here 1428
+ok  15 longest cycle of rule 90 on 14 cells                            printed 14           here 14
+ok  15 longest cycle of rule 184 on 14 cells                           printed 14           here 14
+ok  15 flow of traffic at density 0.7                                  printed 0.3          here 0.3
+ok  16 damage for K = 3, fixed point of the average rule               printed 38.2         here 38.1966
+ok  16 damage for K = 4, fixed point of the average rule               printed 45.6         here 45.6311
+ok  16 yeast: number of end states                                     printed 7            here 7
+ok  16 yeast: largest basin                                            printed 1764         here 1764
+ok  16 yeast: the other basins (as a sum of squares)                   printed 34862        here 34862
+ok  17 time between slips at 1.05                                      printed 19.6         here 19.6254
+ok  17 lead when locked at 0.8, degrees                                printed 53           here 53.1301
+ok  17 order of 4000 clocks at K = 2                                   printed 0.71         here 0.705312
+ok  18 sunspots: mean                                                  printed 50           here 49.7521
+ok  18 sunspots: correlation at 11 years                               printed 0.67         here 0.672121
+ok  20 share of years in which the number rises                        printed 41           here 41.2338
+ok  20 answer 2                                                        printed 0.87         here 0.871488
+ok  21 answer 1                                                        printed 0.754        here 0.754069
+ok  21 answer 2, period                                                printed 5.5          here 5.53633
+ok  22 pendulum of size 0.5: elliptic integral                         printed 6.38         here 6.38279
+ok  22 the same swing under the equation found                         printed 6.39         here 6.3892
+ok  22 pendulum of size 1.0: elliptic integral                         printed 6.7          here 6.69998
+ok  22 the same swing under the equation found                         printed 6.7          here 6.6984
+ok  22 pendulum of size 2.0: elliptic integral                         printed 8.35         here 8.34975
+ok  22 the same swing under the equation found                         printed 8.72         here 8.73879
+ok  22 pendulum of size 2.6: elliptic integral                         printed 10.95        here 10.9464
+ok  23 answer 4, starting error in ten-thousandths                     printed 2.6          here 2.59984
+ok  23 answer 5                                                        printed 1.65         here 1.65
+ok  24 straight-line rule for the Sun, 1 years ahead                   printed 0.44         here 0.442902
+ok  24 straight-line rule for the Sun, 3 years ahead                   printed 0.74         here 0.738993
+ok  24 straight-line rule for the Sun, 5 years ahead                   printed 0.77         here 0.767116
+ok  24 eleven years before, 1 year ahead                               printed 0.83         here 0.830369
+ok  24 answer 4                                                        printed 3.2          here 3.16228
+ok  1  year 42 of the first pond                                       printed 0.92         here 0.916979
+ok  1  year 42 of the second pond                                      printed 0.1          here 0.0963279
+ok  1  from 200 mg, days to 5 per cent of the final level              printed 3            here 3
+ok  2  the pond at r = 3 after 10 000 years                            printed 0.0024       here 0.00234698
+ok  2  two steps at r = 3 from an error of 0.01                        printed 0.00998173   here 0.00998173
+ok  2  two steps at r = 3 from an error of -0.07                       printed -0.0644743   here -0.0644743
+ok  4  answer 8, standard error of 100 linked readings                 printed 0.01         here 0.00995118
+ok  6  size of the eigenvalues in the warning                          printed 0.9          here 0.9
+ok  6  what that matrix does to (0, 1)                                 printed 2.06         here 2.06155
+ok  6  answer 7, c = 0.7483                                            printed 0.9          here 0.899974
+ok  7  multipliers of the driven pendulum                              printed 0.095        here 0.0947802
+ok  7  their product                                                   printed 0.009        here 0.00898329
+ok  7  largest gap after 400 turns                                     printed 0.005        here 0.00505063
+ok  7  answer 7, turns before 1.4142 repeats                           printed 5000         here 5000
+ok  8  passage of the bottleneck, 0.001 below the window               printed 36           here 35.8027
+ok  8  passage of the bottleneck, 0.0001 below the window              printed 113          here 113.218
+ok  8  passage of the bottleneck, 1e-05 below the window               printed 358          here 358.027
+ok  8  last step of the figure of doublings                            printed 0.0044       here 0.00435
+ok  9  answer 4, points of least period ten                            printed 990          here 990
+ok  10 digits in a rare yes                                            printed 0.081        here 0.0807931
+ok  11 largest covariance between years, lags 1 to 5                   printed 0            here 2.11962e-17
+ok  11 variance of an average of six years                             printed 0.0208333    here 0.0208333
+ok  11 answer 8                                                        printed 3            here 3
+ok  12 radius of the ball                                              printed 43.9         here 43.8786
+ok  12 all of twelve far starts are inside it from t = 6 on            printed 1            here 1
+ok  12 steps of 0.01 and 0.005 part                                    printed 13.1         here 13.12
+ok  12 answer 8, rate less its bound is never positive                 printed 1            here 1
+ok  13 answer 4, after 16 steps                                        printed 0.0026       here 0.00258125
+ok  13 answer 4, after 32 steps                                        printed 0            here 0
+ok  13 answer 4, slopes round the cycle                                printed 0.417        here 0.416635
+ok  14 chance that 100 members miss an event of 1 per cent             printed 0.37         here 0.366032
+ok  14 answer 3(c)                                                     printed 36           here 36.417
+ok  14 ranks 5 to 36 of 40                                             printed 76           here 75.525
+ok  14 honest score of the 80 per cent range                           printed 76           here 75.975
+ok  14 honest score of the 50 per cent range                           printed 48           here 47.835
+ok  14 honest score of the 95 per cent range                           printed 90           here 90.3375
+ok  15 rule 90 and Pascal's triangle, 64 steps                         printed 1            here 1
+ok  16 project, five leaves                                            printed 0.85         here 0.846667
+ok  16 project, knocks on the first ten                                printed 0.77         here 0.77
+ok  17 answer 3                                                        printed 9.47226      here 9.47226
+ok  18 peaks of the Sun                                                printed 28           here 28
+ok  18 local maxima of the Sun                                         printed 36           here 36
+ok  20 share of rises with lopsided kicks                              printed 41           here 40.96
+ok  20 the Sun rises in 127 years                                      printed 127          here 127
+ok  21 the bridge, entry 11                                            printed 0.9802       here 0.980199
+ok  21 the bridge, entry 12                                            printed 0.1967       here 0.196696
+ok  21 the bridge, entry 21                                            printed -0.1967      here -0.196696
+ok  21 the bridge, entry 22                                            printed 0.9605       here 0.960529
+ok  21 the slow curve y = 1.25 x^2                                     printed 0            here 3.30491e-12
+ok  21 answer 4                                                        printed 0.863636     here 0.863071
+ok  22 all small terms at once: 5, 3, 2 terms                          printed 1            here 1
+ok  22 one at a time: 5, 4, 3, 2 terms                                 printed 1            here 1
+ok  23 a radius of zero                                                printed 0            here 0
+ok  23 its second fixed point                                          printed 1.78         here 1.78345
+ok  24 error of the estimated start, per cent of the spread            printed 0.16         here 0.167764
+
+138 checks, 0 failed

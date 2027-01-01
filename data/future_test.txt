@@ -1,0 +1,33 @@
+ok  rhythm: long-run average                                       4 of 4 unchanged
+ok  rhythm: analogues                                              4 of 4 unchanged
+ok  rhythm: straight-line rule                                     4 of 4 unchanged
+ok  rhythm: found equations                                        4 of 4 unchanged
+ok  rhythm: reservoir                                              4 of 4 unchanged
+ok  rhythm: the true rule                                          4 of 4 unchanged
+ok  rhythm: the true rule, start estimated                         4 of 4 unchanged
+ok  pond: long-run average                                         4 of 4 unchanged
+ok  pond: analogues                                                4 of 4 unchanged
+ok  pond: straight-line rule                                       4 of 4 unchanged
+ok  pond: found equations                                          4 of 4 unchanged
+ok  pond: reservoir                                                4 of 4 unchanged
+ok  pond: the true rule                                            4 of 4 unchanged
+ok  pond: the true rule, start estimated                           4 of 4 unchanged
+ok  storm: long-run average                                        4 of 4 unchanged
+ok  storm: analogues                                               4 of 4 unchanged
+ok  storm: straight-line rule                                      4 of 4 unchanged
+ok  storm: found equations                                         4 of 4 unchanged
+ok  storm: reservoir                                               4 of 4 unchanged
+ok  storm: the true rule                                           4 of 4 unchanged
+ok  storm: analogues with delays (48 settings)                     4 of 4 unchanged
+ok  storm: found equations (48 settings)                           4 of 4 unchanged
+ok  storm: the true rule, start estimated                          4 of 4 unchanged
+ok  Sun, Lesson 19: analogues                                      14 of 14 unchanged
+ok  Sun, Lesson 24: mean                                           14 of 14 unchanged
+ok  Sun, Lesson 24: last                                           14 of 14 unchanged
+ok  Sun, Lesson 24: analogue                                       14 of 14 unchanged
+ok  Sun, Lesson 24: linear                                         14 of 14 unchanged
+ok  Sun, Lesson 24: equations                                      14 of 14 unchanged
+ok  Sun, Lesson 24: reservoir                                      14 of 14 unchanged
+ok  listing of the reservoir, Lesson 23                            400 of 400 unchanged
+
+590 forecasts made twice, 0 changed

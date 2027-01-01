@@ -1,0 +1,4 @@
+# The programs write their files with Unix line ends, and "run_all.py --check" compares them
+# byte for byte. So every text file is checked out with Unix line ends on every system.
+* text=auto eol=lf
+*.png binary

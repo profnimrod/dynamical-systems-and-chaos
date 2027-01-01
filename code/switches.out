@@ -1,0 +1,4 @@
+attractor [(0, 0, 0)]  reached from 1 states
+attractor [(0, 0, 1)]  reached from 1 states
+attractor [(0, 1, 1), (1, 0, 1)]  reached from 4 states
+attractor [(1, 1, 1)]  reached from 2 states
